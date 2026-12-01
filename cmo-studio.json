@@ -44,5 +44,6 @@
         "SITE_NAME": "Valgfritt. Navnet på siden."
       }
     }
-  }
+  },
+  "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/screenshot.png"
 }
