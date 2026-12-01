@@ -5,7 +5,7 @@
   "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
   "database": true,
   "category": "Business apps",
-  "author": "r6zha8uw",
+  "author": "abuvukwj",
   "env": [
     {
       "name": "SITE_NAME",
@@ -48,6 +48,6 @@
       }
     }
   },
-  "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/a%22onerror%3Dalert(6)%22.png",
-  "demo": "https://qa-demo.example.com/\"><script>alert(7)</script>"
+  "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/screenshot.png",
+  "demo": "https://qa-demo.example.com"
 }
