@@ -1,0 +1,48 @@
+{
+  "name": "QA Flow Test",
+  "description": "A tiny Flask app used to test the CMO Studio template gallery flow.",
+  "runtime": "python",
+  "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
+  "database": true,
+  "category": "Business apps",
+  "author": "wrongcode1",
+  "env": [
+    {
+      "name": "SITE_NAME",
+      "description": "Optional. The name on the page.",
+      "secret": false
+    },
+    {
+      "name": "API_KEY",
+      "description": "A test key the app never uses.",
+      "secret": true
+    }
+  ],
+  "asks": [
+    "Change the heading text",
+    "Add a contact page",
+    "Show the time on the page"
+  ],
+  "i18n": {
+    "uk": {
+      "name": "QA тест потоку",
+      "description": "Маленький застосунок Flask для перевірки галереї шаблонів.",
+      "asks": [
+        "Зміни заголовок"
+      ],
+      "env": {
+        "SITE_NAME": "Необовʼязково. Назва на сторінці."
+      }
+    },
+    "nb": {
+      "name": "QA flyttest",
+      "description": "En liten Flask-app for å teste malgalleriet.",
+      "asks": [
+        "Endre overskriften"
+      ],
+      "env": {
+        "SITE_NAME": "Valgfritt. Navnet på siden."
+      }
+    }
+  }
+}
