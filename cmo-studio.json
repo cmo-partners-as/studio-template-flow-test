@@ -5,7 +5,7 @@
   "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
   "database": true,
   "category": "Business apps",
-  "author": "wrongcode1",
+  "author": "3qnc4ztn",
   "env": [
     {
       "name": "SITE_NAME",
