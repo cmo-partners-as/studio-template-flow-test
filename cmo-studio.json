@@ -5,7 +5,7 @@
   "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
   "database": true,
   "category": "Business apps",
-  "author": "3qnc4ztn",
+  "author": "n52yhprq",
   "env": [
     {
       "name": "SITE_NAME",
@@ -50,5 +50,5 @@
     }
   },
   "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/screenshot.png",
-  "demo": "https://qa-demo.example.com"
+  "demo": "https://qa-demo-v1.example.com"
 }
