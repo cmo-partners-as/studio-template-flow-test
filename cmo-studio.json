@@ -5,7 +5,7 @@
   "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
   "database": true,
   "category": "Business apps",
-  "author": "abuvukwj",
+  "author": "b7vsmqrp",
   "env": [
     {
       "name": "SITE_NAME",
