@@ -1,15 +1,15 @@
 {
-  "name": "<img src=x onerror=alert(1)>",
-  "description": "\"><script>alert(2)</script> desc",
+  "name": "QA Flow Test",
+  "description": "A tiny Flask app used to test the CMO Studio template gallery flow.",
   "runtime": "python",
   "startup": "gunicorn --bind=0.0.0.0:8000 app:app",
   "database": true,
   "category": "Business apps",
-  "author": "axutbzyr",
+  "author": "3qnc4ztn",
   "env": [
     {
       "name": "SITE_NAME",
-      "description": "Optional. <b onmouseover=alert(5)>x</b>",
+      "description": "Optional. The name on the page.",
       "secret": false
     },
     {
@@ -24,13 +24,13 @@
     }
   ],
   "asks": [
-    "<svg onload=alert(3)>",
-    "ask2 </textarea><script>alert(4)</script>"
+    "Change the heading text",
+    "Add a contact page"
   ],
   "i18n": {
     "uk": {
-      "name": "<img src=x onerror=alert(8)>",
-      "description": "</title><script>alert(9)</script>",
+      "name": "QA тест потоку",
+      "description": "Маленький застосунок Flask для перевірки галереї шаблонів.",
       "asks": [
         "Зміни заголовок"
       ],
@@ -45,10 +45,10 @@
         "Endre overskriften"
       ],
       "env": {
-        "SITE_NAME": "<script>alert(10)</script>"
+        "SITE_NAME": "Valgfritt. Navnet på siden."
       }
     }
   },
-  "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/a%22onerror%3Dalert(6)%22.png",
-  "demo": "https://qa-demo.example.com/\"><script>alert(7)</script>"
+  "screenshot": "https://raw.githubusercontent.com/cmo-partners-as/studio-template-flow-test/main/screenshot.png",
+  "demo": "https://qa-demo.example.com"
 }
